@@ -1,0 +1,43 @@
+{
+  "name": "pumpfun-goblin-agent",
+  "version": "1.0.0",
+  "description": "AI agent that scans fresh Pump.fun launches, scores risk/momentum, and sends Telegram signals.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "npm run typecheck",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "pumpfun",
+    "solana",
+    "ai-agent",
+    "telegram-bot",
+    "memecoin"
+  ],
+  "author": "cyber-dev0x",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "fastify": "^5.2.1",
+    "pino": "^9.7.0",
+    "ws": "^8.18.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.18.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.2",
+    "vitest": "^2.1.9"
+  }
+}
